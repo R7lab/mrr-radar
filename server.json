@@ -1,0 +1,57 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.R7lab/mrr-radar",
+  "title": "MRR-Radar: Stripe-Verified SaaS MRR & M&A Multiples",
+  "description": "Stripe-verified SaaS MRR leaderboard, /acquire M&A asking multiples, profit margins & founder X.",
+  "version": "1.0.0",
+  "websiteUrl": "https://r7ai.xyz/mrr",
+  "repository": {
+    "url": "https://github.com/R7lab/mrr-radar",
+    "source": "github",
+    "id": "1511753071"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/R7lab/r7lab-mcp-actors/main/assets/r7lab-logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/r7lab/mrr-radar:1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://r7ai.xyz/mrr/api/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "freeTier": "Free zero-key remote MCP via https://r7ai.xyz/mrr/api/mcp (30 calls/hr) or unlimited local Docker stdio",
+      "categories": [
+        "saas",
+        "mrr",
+        "startups",
+        "acquisitions",
+        "micro-pe",
+        "revenue",
+        "stripe",
+        "osint"
+      ],
+      "tools": [
+        "get_verified_mrr_leaderboard: Filter and rank Stripe/RevenueCat/Paddle/Whop-verified SaaS MRR, 30-day revenue, all-time revenue, and 30-day growth leaderboards by keyword and minimum MRR",
+        "screen_saas_ma_deals: Screen active TrustMRR /acquire SaaS M&A deals by asking price cap, annualized revenue multiple, minimum MRR, keyword, and sort order (multiple, asking price, MRR, profit margin)",
+        "get_startup_mrr_profile: Retrieve full Stripe-verified startup MRR, 30d/all-time revenue, M&A asking terms, profit margin, active subscriptions, tech stack, founder X profile & comparable peers by slug or name"
+      ]
+    }
+  }
+}
