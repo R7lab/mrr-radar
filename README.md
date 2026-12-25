@@ -74,6 +74,12 @@ Claude Desktop / Cursor MCP config:
 }
 ```
 
+### Try Online on Glama
+
+View the MRR-Radar MCP server listing on [Glama (`R7lab/mrr-radar`)](https://glama.ai/mcp/servers/R7lab/mrr-radar) to:
+- Browse all 3 MCP tools, schemas, and the live quality score badge.
+- Test the server online before installing using [Glama MCP Inspector](https://glama.ai/mcp/inspector).
+
 ### MCP Tools
 
 1. **`get_verified_mrr_leaderboard`** — Query and rank verified SaaS revenue leaderboards by `query` (keyword across name, category, description, tech stack, payment provider, founder), `min_mrr_usd`, `sort_by` (`mrr_desc`, `revenue_30d_desc`, `revenue_total_desc`, `growth_desc`), and `max_items` (`1..30`).
