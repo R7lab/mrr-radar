@@ -13,7 +13,7 @@
 - **Live MRR Financial Terminal**: [https://r7ai.xyz/mrr](https://r7ai.xyz/mrr) *(real-time verified SaaS MRR leaderboard, `/acquire` valuation multiple screener & SSR startup valuation reports)*
 - **Remote Streamable-HTTP MCP**: `https://r7ai.xyz/mrr/api/mcp` *(Official MCP Registry: `io.github.R7lab/mrr-radar`)*
 - **Docker Stdio MCP**: `docker run -i --rm ghcr.io/r7lab/mrr-radar:latest`
-- **Pay-Per-Call x402 REST (`$0.01` Base/Polygon USDC)**: `https://r7ai.xyz/mcp/v1/trustmrr`
+- **Pay-Per-Call x402 v2 REST (`$0.01` Base/Polygon USDC)**: `POST https://r7ai.xyz/mcp/v1/trustmrr` ([x402scan listing](https://www.x402scan.com/server/b9a9f5ab-7e7d-495c-84e3-fb55700a2902))
 - **LIVE Apify Store Actor (PPE, `$0.40/1K` items)**: [apify.com/r7lab/trustmrr-revenue-scraper](https://apify.com/r7lab/trustmrr-revenue-scraper)
 
 ---
@@ -116,7 +116,7 @@ python3 mrr_radar.py --stdio
 ## Bulk & Pay-Per-Call APIs
 
 - **LIVE Apify Store Actor (Pay-Per-Event, `$0.40/1K` items)**: [https://apify.com/r7lab/trustmrr-revenue-scraper](https://apify.com/r7lab/trustmrr-revenue-scraper)
-- **x402 Micropayment REST (`$0.01` Base/Polygon USDC, zero signup)**: `POST https://r7ai.xyz/mcp/v1/trustmrr`
+- **x402 v2 Micropayment REST (`$0.01` Base/Polygon USDC, zero signup)**: `POST https://r7ai.xyz/mcp/v1/trustmrr` ([x402scan listing](https://www.x402scan.com/server/b9a9f5ab-7e7d-495c-84e3-fb55700a2902))
 - **Live Web Terminal & SSR Startup Valuation Reports**: [https://r7ai.xyz/mrr](https://r7ai.xyz/mrr)
 
 ---
