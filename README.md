@@ -130,3 +130,10 @@ python3 -m unittest discover -s tests -v
 ## License
 
 MIT — © 2026 R7Lab
+
+## Standalone Lead & Market Intel Pro Suite ($9 · Zero API Keys)
+
+Need CRM-ready CSV exports combining **YC startups + HN hiring + Podcast owner emails + Korea Crypto + Prediction Market scanners** with zero API keys?
+
+- **[B2B Lead Export, Outreach and Market Intel Pro ($9 one-time)](https://agensi.io/skills/b2b-lead-export-outreach-and-market-intel-pro)** — standalone pure Python 3 CLI bundle on Agensi
+- [Browse all 8 R7Lab Agent Skills (6 free + 2 Pro)](https://agensi.io/creators/r7lab)
